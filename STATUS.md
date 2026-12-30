@@ -1,6 +1,6 @@
 # Repository activity snapshot
 
-Generated: 2026-12-29T15:50:25.791207+00:00
+Generated: 2026-12-30T15:16:36.050184+00:00
 
 Metadata only; not proof of gameplay.
 
@@ -9,7 +9,7 @@ Metadata only; not proof of gameplay.
 | [ubiquitarianism/leonida](https://github.com/ubiquitarianism/leonida) | pc-port | ? | ? | ? | HTTP 404 |
 | [LeonidaReforge/Leonida](https://github.com/LeonidaReforge/Leonida) | pc-port | ? | ? | ? | HTTP 404 |
 | [luizwidmer/palmetto](https://github.com/luizwidmer/palmetto) | pc-port | 2026-11-28T17:49:11Z | 20 | 0 | Archived |
-| [pixl27/ProjectReCity](https://github.com/pixl27/ProjectReCity) | pc-port | 2026-12-29T08:51:21Z | 331 | 54 | Accessible |
+| [pixl27/ProjectReCity](https://github.com/pixl27/ProjectReCity) | pc-port | 2026-12-29T08:51:21Z | 331 | 55 | Accessible |
 | [Marvisak/VIctory](https://github.com/Marvisak/VIctory) | pc-port | ? | ? | ? | HTTP 451 |
 | [JamesCicada/GTAVI-Recomp](https://github.com/JamesCicada/GTAVI-Recomp) | pc-port | 2026-12-23T14:47:43Z | 104 | 0 | Archived |
 | [SailmakerEnhance/Leonida](https://github.com/SailmakerEnhance/Leonida) | pc-port | ? | ? | ? | HTTP 404 |
@@ -30,15 +30,15 @@ Metadata only; not proof of gameplay.
 | [Dark3581/AnyBox](https://github.com/Dark3581/AnyBox) | runtime | 2026-11-26T19:46:18Z | 6 | 0 | Archived |
 | [puffnfresh/rebox](https://github.com/puffnfresh/rebox) | runtime | ? | ? | ? | HTTP 404 |
 | [jadeowaowa/scarlett-layer](https://github.com/jadeowaowa/scarlett-layer) | runtime | 2026-11-24T00:30:36Z | 47 | 3 | Accessible |
-| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | runtime | 2026-12-29T15:29:29Z | 64110 | 1069 | Accessible |
+| [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | runtime | 2026-12-30T15:01:40Z | 64127 | 1067 | Accessible |
 | [rpatty-dev/PercyStar](https://github.com/rpatty-dev/PercyStar) | assets | 2026-12-07T09:12:52Z | 135 | 1 | Accessible |
-| [holdmysocks/SixNG](https://github.com/holdmysocks/SixNG) | assets | 2026-12-29T05:54:54Z | 231 | 0 | Accessible |
+| [holdmysocks/SixNG](https://github.com/holdmysocks/SixNG) | assets | 2026-12-30T12:56:13Z | 232 | 4 | Accessible |
 | [Ahmet-Dedeler/Percy6Stars](https://github.com/Ahmet-Dedeler/Percy6Stars) | assets | 2026-12-02T23:40:58Z | 54 | 0 | Fork |
 | [DesignWithTommy/6to5m](https://github.com/DesignWithTommy/6to5m) | assets | 2026-11-23T23:52:40Z | 26 | 1 | Accessible |
 | [Ahmet-Dedeler/bcpack-rs](https://github.com/Ahmet-Dedeler/bcpack-rs) | assets | 2026-12-05T08:16:00Z | 29 | 0 | Accessible |
 | [fishingpvalues/gta6-pc-port-hub](https://github.com/fishingpvalues/gta6-pc-port-hub) | tracking | 2026-11-22T19:08:36Z | 17 | 6 | Archived |
-| [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | tracking | 2026-12-11T19:53:09Z | 9243 | 405 | Archived |
-| [hubby121/portwatch-vi](https://github.com/hubby121/portwatch-vi) | tracking | 2026-12-29T07:02:03Z | 0 | 0 | Accessible |
-| [alan-r-henry/gta6-pc-tracker](https://github.com/alan-r-henry/gta6-pc-tracker) | tracking | 2026-12-29T07:37:19Z | 0 | 3 | Accessible |
+| [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | tracking | 2026-12-11T19:53:09Z | 9241 | 404 | Archived |
+| [hubby121/portwatch-vi](https://github.com/hubby121/portwatch-vi) | tracking | 2026-12-30T14:15:08Z | 0 | 0 | Accessible |
+| [alan-r-henry/gta6-pc-tracker](https://github.com/alan-r-henry/gta6-pc-tracker) | tracking | 2026-12-30T07:02:04Z | 0 | 3 | Accessible |
 | [pagiii/gta6-tracker](https://github.com/pagiii/gta6-tracker) | tracking | 2026-11-22T15:58:08Z | 20 | 3 | Accessible |
-| [Ahmet-Dedeler/awesome-gta6-reverse-engineering](https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering) | tracking | 2026-12-29T11:24:21Z | 1407 | 1 | Accessible |
+| [Ahmet-Dedeler/awesome-gta6-reverse-engineering](https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering) | tracking | 2026-12-29T11:24:21Z | 1421 | 3 | Accessible |
